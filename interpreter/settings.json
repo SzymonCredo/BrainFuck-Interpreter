@@ -1,0 +1,28 @@
+{
+  "custom_functions": {
+	"desc": "Funkcje dodane do kompilatora g\u0142\u00f3wnie w celach debugowania by uzyska\u0107 pe\u0142n\u0105 list\u0119 u\u017cyj",
+	"comment": {
+	  "desc": "symbol komentuj\u0105cy kod do nast\u0119pnego wyst\u0105pienia",
+	  "enable": true,
+	  "char": "&"
+	},
+	"inspection": {
+	  "desc": "symbol po kt\u00f3rego odczytaniu program wy\u015bwietli podstawowe dane takie jak obecn\u0105 lokalizacje pointera oraz obraz ca\u0142ego obszaru u\u017cytkowego",
+	  "enable": true,
+	  "char": "C"
+	},
+	"marker": {
+	  "desc": "symbol po kt\u00f3rego odczytaniu program wy\u015bwietli przerywnik (###)",
+	  "enable": true,
+	  "char": "|"
+	}
+  },
+  "auto_dev_mode": {
+	"desc": "Domy\u015blny tryb (jest mo\u017cliwe zdefionowania kt\u00f3re customowe funkcje s\u0105 dost\u0119pne tylko w jednym trybie)",
+	"value": false
+  },
+  "workspace_limit": {
+	"desc": "Maksymalna wielko\u015b\u0107 obszaru u\u017cytkowego (-1 znaczy niesko\u0144czony)",
+	"value": 300
+  }
+}

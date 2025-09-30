@@ -1,0 +1,29 @@
+{
+  "help": [
+	"Wyświetl listę komend",
+	{
+	  "<command>": "komenda której dotyczy opis [opcjonalne]"
+	}
+  ],
+  "exit": [
+	"Opuść program",
+	{}
+  ],
+  "info": [
+	"Wyświetla informacje na temat aplikacji",
+	{}
+  ],
+  "show": [
+	"Wyświetla ustawienia aplikacji",
+	{
+	  "<target>": "ustawienie które ma zostać wyświetlone [opcjonalne]"
+	}
+  ],
+  "set": [
+	"Zmienia wartość danego ustawienia",
+	{
+	  "<target>": "ustawienie które ma zostać zmienione, jeśli ustawienie w folderze należy użyć formy folder/ustawienie",
+	  "<value>": "wartość na którą zostanie zmienione ustawienie"
+	}
+  ]
+}
